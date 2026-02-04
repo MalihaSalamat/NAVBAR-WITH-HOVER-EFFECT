@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: black;
+}
+
+nav {
+    position: relative;
+    height: 50px;
+    background: rgb(17, 16, 16);
+    width: 650px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+nav a {
+    position: relative;
+    font-size: 1em;
+    display: inline-block;
+    color: aliceblue;
+    text-decoration: none;
+    padding: 0 18px;
+    font-weight: 500;
+    z-index: 1;
+}
+nav span {
+position: absolute;
+top: 0;
+left: 0;
+width: 95px;
+height: 100%;
+background: linear-gradient(45deg, #4f1919, #ff3333);
+border-radius: 8px;
+
+
+}
+nav a:nth-child(1):hover~span
+{
+    left: 3;
+    width: 90px;
+}
+nav a:nth-child(2):hover~span
+{
+    left: 101px;
+      transition: all 0.4s ease;
+}
+nav a:nth-child(3):hover~span
+{
+    left: 214px;
+    width: 110px;
+       transition: all 0.4s ease;
+}
+nav a:nth-child(4):hover~span
+{
+    left: 335px;
+    width: 110px;
+       transition: all 0.4s ease;
+}
+nav a:nth-child(5):hover~span
+{
+    left: 450px;
+    width: 90px;
+       transition: all 0.4s ease;
+}
+nav a:nth-child(6):hover~span
+{
+    left: 549px;
+    width: 90px;
+       transition: all 0.5s ease;
+}
